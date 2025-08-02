@@ -1,16 +1,27 @@
-# to_do_list
+# 📝 Lista de Tarefas (ToDo List) - Flutter
 
-A new Flutter project.
+Este é um aplicativo simples de **lista de tarefas (ToDo List)** desenvolvido com Flutter. Ele permite que o usuário adicione, marque como concluído, remova tarefas e armazene os dados localmente no dispositivo. As tarefas são ordenadas por status (pendente/concluído) e por data de criação.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- ✅ Adicionar novas tarefas
+- 🗑️ Remover tarefas com deslize (Dismissible)
+- ✔️ Marcar ou desmarcar como concluída
+- 📥 Armazenamento local utilizando `path_provider`
+- 📆 Exibição da data de criação no formato `dd/MM/yyyy`
+- ⬇️ Tarefas pendentes sempre aparecem primeiro, ordenadas por data de criação
+- 🔄 Undo para desfazer remoção recente
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 💻 Tecnologias Utilizadas
+
+- Dart: 3.8.1
+- Flutter: 3.32.7
+- `path_provider` (armazenamento local)
+- `Material Design`
+
+---
+
